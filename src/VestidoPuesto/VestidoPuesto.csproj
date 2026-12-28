@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>VestidoPuesto</AssemblyName>
+    <LangVersion>latest</LangVersion>
+    <Version>0.7.3</Version>
+    <GameDir Condition="'$(GameDir)'==''">D:\Steam\steamapps\common\Dressmaker</GameDir>
+    <Managed>$(GameDir)\Dressmaker_Data\Managed</Managed>
+    <Bep>$(MSBuildThisFileDirectory)..\..\herramientas\BepInEx\BepInEx\core</Bep>
+    <DebugType>none</DebugType>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(Bep)\BepInEx.dll;$(Bep)\0Harmony.dll" Private="false" />
+    <Reference Include="$(Managed)\Assembly-CSharp.dll;$(Managed)\Framework.dll;$(Managed)\Deform.dll;$(Managed)\UnityEngine.dll;$(Managed)\UnityEngine.CoreModule.dll;$(Managed)\UnityEngine.UI.dll;$(Managed)\UnityEngine.IMGUIModule.dll;$(Managed)\UnityEngine.TextRenderingModule.dll;$(Managed)\UnityEngine.UIModule.dll;$(Managed)\UnityEngine.ImageConversionModule.dll;$(Managed)\Unity.RenderPipelines.Universal.Runtime.dll;$(Managed)\Unity.RenderPipelines.Core.Runtime.dll;$(Managed)\Unity.Mathematics.dll;$(Managed)\UnityEngine.PhysicsModule.dll;$(Managed)\UnityEngine.AnimationModule.dll;$(Managed)\UnityEngine.ScreenCaptureModule.dll;$(Managed)\YarnSpinner.Unity.dll" Private="false" />
+    <EmbeddedResource Include="clientas\Adora.bin.gz" LogicalName="clientas/Adora" />
+    <EmbeddedResource Include="clientas\Alice.bin.gz" LogicalName="clientas/Alice" />
+    <EmbeddedResource Include="clientas\Dorothy.bin.gz" LogicalName="clientas/Dorothy" />
+    <EmbeddedResource Include="clientas\Edith.bin.gz" LogicalName="clientas/Edith" />
+    <EmbeddedResource Include="clientas\Fiona.bin.gz" LogicalName="clientas/Fiona" />
+    <EmbeddedResource Include="clientas\Marie.bin.gz" LogicalName="clientas/Marie" />
+    <EmbeddedResource Include="clientas\Priya.bin.gz" LogicalName="clientas/Priya" />
+    <EmbeddedResource Include="clientas\Prudence.bin.gz" LogicalName="clientas/Prudence" />
+    <EmbeddedResource Include="clientas\Rose.bin.gz" LogicalName="clientas/Rose" />
+    <EmbeddedResource Include="poses\Prudence_normal.bin.gz" LogicalName="poses/Prudence_normal" />
+    <EmbeddedResource Include="poses\Prudence_feliz.bin.gz" LogicalName="poses/Prudence_feliz" />
+    <EmbeddedResource Include="poses\Rose_normal.bin.gz" LogicalName="poses/Rose_normal" />
+    <EmbeddedResource Include="poses\Rose_feliz.bin.gz" LogicalName="poses/Rose_feliz" />
+    <EmbeddedResource Include="poses\Rose_triste.bin.gz" LogicalName="poses/Rose_triste" />
+    <EmbeddedResource Include="clientas\Vivian.bin.gz" LogicalName="clientas/Vivian" />
+  </ItemGroup>
+</Project>
